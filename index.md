@@ -30,6 +30,7 @@ the search for weakly modeled gravitational-wave signals (bursts).
 ## Links
 
 - [Publications](publications/)
+- [CV](documents/cv_short.pdf)
 - [Research](research/)
 - [GitHub](https://github.com/adrianmacquet)
 - [ORCID](https://orcid.org/0000-0001-5955-6415)
