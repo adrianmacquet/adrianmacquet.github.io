@@ -6,7 +6,7 @@ permalink: /
 
 # Adrian Macquet
 
-**CNRS Research Scientist**
+**CNRS Researcher**
 
 [Astroparticule et Cosmologie (APC)](https://apc.u-paris.fr/)  
 Université Paris Cité — CNRS  
@@ -25,16 +25,14 @@ LIGO-Virgo-KAGRA scientific collaboration, where I have been
 involved in the development of data analysis methods and
 the search for weakly modeled gravitational-wave signals (bursts).
 
-## Research interests
 
 ## Links
 
 - [Publications](publications/)
 - [CV](documents/cv_short.pdf)
-- [Research](research/)
 - [GitHub](https://github.com/adrianmacquet)
 - [ORCID](https://orcid.org/0000-0001-5955-6415)
 
 ## Contact
 
-Email: adrian.macquet@apc.in2p3.fr
+Email: [adrian.macquet@apc.in2p3.fr](adrian.macquet@apc.in2p3.fr)

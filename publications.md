@@ -13,6 +13,8 @@ permalink: /publications/
 
 * **A. Macquet**, M. A. Bizouard, E. Burns, N. Christensen, M. Coughlin, Z. Wadiasingh, and G. Younes. Search for Long-duration Gravitational-wave Signals Associated with Magnetar Giant Flares. The Astrophysical Journal, Volume 918, Issue 2, id.80, 7 pp (2021). [DOI 10.3847/1538-4357/ac0efd](https://doi.org/10.3847/1538-4357/ac0efd)
 
+* P. Arnault, **A. Macquet**, A. Anglés-Castillo, I. Márquez-Martín, Vi. Pina-Canelles, A. Pérez, G. Di Molfetta, P. Arrighi, and F. Debbasch. Quantum simulation of quantum relativistic diffusion via quantum walks. Journal of Physics A: Mathematical and Theoretical, Volume 53, Issue 20, id.205303, 39 pp (2020). [DOI 10.1088/1751-8121/ab8245](https://doi.org/10.1088/1751-8121/ab8245) [arxiv](https://arxiv.org/abs/1911.09791)
+
 ## LIGO-Virgo-Kagra collaboration papers
 
 LVK papers for which I had a significant contribution:
