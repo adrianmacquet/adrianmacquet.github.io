@@ -1,0 +1,22 @@
+# Site information
+title: "Adrian Macquet"
+description: "CNRS Researcher in Gravitational-Wave Astronomy"
+author: "Adrian Macquet"
+
+# Website URL
+url: "https://adrianmacquet.github.io"
+baseurl: ""
+
+# Language
+lang: en
+
+# Markdown settings
+markdown: kramdown
+
+# Theme
+theme: minima
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
