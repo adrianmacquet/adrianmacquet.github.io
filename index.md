@@ -16,19 +16,14 @@ Paris, France
 
 ## About me
 
-I am a CNRS Researcher at the Astroparticule et Cosmologie
+I am a CNRS researcher at the Astroparticule et Cosmologie
 (APC) laboratory in Paris, France.
 
 My research focuses on gravitational-wave data analysis and the
 astrophysics of compact objects. I am a member of the
 LIGO-Virgo-KAGRA scientific collaboration, where I have been
 involved in the development of data analysis methods and
-the search for gravitational-wave signals.
-
-My current research interests include the study of compact
-object populations, the detection of weakly modelled
-gravitational-wave transients, and the development of data
-analysis methods for future gravitational-wave observatories.
+the search for weakly modeled gravitational-wave signals (bursts).
 
 ## Research interests
 
